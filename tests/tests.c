@@ -800,7 +800,7 @@ bool sirtest_textstylesanity(void) {
     _sir_eqland(pass, sir_debug("override style"));
 
     _sir_eqland(pass, sir_info("default style"));
-    _sir_eqland(pass, sir_settextstyle(SIRL_INFO, SIRTA_NORMAL, SIRTC_GREEN, SIRTC_MAGENTA));
+    _sir_eqland(pass, sir_settextstyle(SIRL_INFO, SIRTA_DIM, SIRTC_GREEN, SIRTC_MAGENTA));
     _sir_eqland(pass, sir_info("override style"));
 
     _sir_eqland(pass, sir_notice("default style"));
