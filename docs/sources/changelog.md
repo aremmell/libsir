@@ -135,7 +135,7 @@
 - Windows got a lot of love, and support for that platform is better than ever
   - A Visual Studio 2022 solution can now be found in the [msvs](https://github.com/aremmell/libsir/tree/master/msvs) directory with both `x64` and `arm64` configurations
 - New macros in [sir/ansimacros.h](https://github.com/aremmell/libsir/blob/master/include/sir/ansimacros.h) that can be used with libsir or anything
-  that writes to stdio (*printf, puts, etc.*): `printf(RED("Oh lawd, something " ULINE("awful") " has happened!\n");`
+  that writes to stdio (*printf, puts, etc.*): `printf(RED("Oh lawd, something " ULINE("awful") " has happened!\n"));`
 - Test suite:
   - New and more vigorous tests
   - Now supports command‑line arguments:
