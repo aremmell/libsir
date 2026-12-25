@@ -8,7 +8,7 @@
  *
  * **Example**
  *   ~~~
- *   printf(RED("Something terrible happened!" SIR_EOL));
+ *   printf(SIR_RED("Something terrible happened!" SIR_EOL));
  *   ~~~
  *
  * @version 2.2.6
@@ -79,7 +79,7 @@
 /**
  * Creates a sequence of colored characters 's' with foreground color 'fg',
  * background color 'bg', and attributes 'attr' (`0=normal, 1=bold, 2=dim,
- * 3=italic, 4=underlined, 5=blinking, 7=inverted, 9=strikethrough`).
+ * 3=italic, 4=underlined, 5=blinking, 7=inverted, 9=strike-through`).
  * Ends by resetting to the default fg/bg color, and normal attr.
  */
 # if !defined(SIR_NO_TEXT_STYLING)
@@ -92,6 +92,7 @@
 #  define SIR_EMPH(s)      SIR_ESC_SEQ("3", s) SIR_ESC_SEQE("23") /**< Emphasis/italic. */
 #  define SIR_BOLD(s)      SIR_ESC_SEQ("1", s) SIR_ESC_SEQE("22") /**< Bold. */
 #  define SIR_BLINK(s)     SIR_ESC_SEQ("5", s) SIR_ESC_SEQE("25") /**< Blinking text. */
+#  define SIR_DIM(s)       SIR_ESC_SEQ("2", s) SIR_ESC_SEQE("22") /**< Dimmed. */
 
 #  define SIR_BLACK(s)     SIR_COLOR(0, 30, 49, s) /**< Black foreground text. */
 #  define SIR_BLACKB(s)    SIR_COLOR(1, 30, 49, s) /**< Bold black foreground text. */
@@ -142,6 +143,7 @@
 #  define SIR_EMPH(s)      s
 #  define SIR_BOLD(s)      s
 #  define SIR_BLINK(s)     s
+#  define SIR_DIM(s)       s
 
 #  define SIR_BLACK(s)     s
 #  define SIR_BLACKB(s)    s
